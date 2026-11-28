@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://firmachi.kz/sitemap.xml
+
+# Карта сайта для языковых моделей: краткая — /llms.txt,
+# всё содержание одним файлом — /llms-full.txt
