@@ -21,3 +21,6 @@ yarn-error.log*
 
 # SEO audit output (never deploy — publish = "." serves the repo root)
 firmachi.kz-audit/
+
+# Competitor research (never deploy — publish = "." serves the repo root)
+competitor-profiles/
