@@ -67,4 +67,18 @@ export const REELS = [
     poster: '/assets/reel-sportqory.jpg',
     video: 'https://vimeo.com/737061611?fl=pl&fe=sh',
   },
+  {
+    id: 'lc-waikiki-nauryz',
+    kicker: 'Commercial',
+    title: 'LC Waikiki — Наурыз',
+    poster: '/assets/reel-lc-waikiki.jpg',
+    video: 'https://vimeo.com/1070919507?fl=pl&fe=sh',
+  },
+  {
+    id: 'haval-h7',
+    kicker: 'Commercial',
+    title: 'HAVAL H7',
+    poster: '/assets/reel-haval-h7.jpg',
+    video: 'https://vimeo.com/1238682146?fl=pl&fe=sh',
+  },
 ];
