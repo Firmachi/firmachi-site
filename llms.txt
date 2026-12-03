@@ -10,7 +10,7 @@
 ## Факты / Facts
 
 - ТОО «Firmachi» (Firmachi LLP), БИН / tax ID 260540032365, основана в 2018 / founded 2018
-- Основатель и режиссёр / Founder and director: Чингиз Акбаев (Chingiz Akbayev) — https://vimeo.com/chimabue
+- Основатель и режиссёр / Founder and director: Чингиз Акбаев, он же Чингиз Казыханов (Chingiz Akbayev / Chingiz Kazykhanov) — одно лицо, обе фамилии в публикациях. https://vimeo.com/chimabue
 - Алматы, ул. Желтоксан 87 / 87 Zheltoksan Street, Almaty, Kazakhstan
 - Пн–Пт 09:00–18:00 (UTC+5) / Mon–Fri 09:00–18:00 (UTC+5), ответ в течение рабочего дня / reply within one business day
 - Проект со съёмкой — от 500 000 ₸ / a project with a shoot starts at 500,000 ₸
@@ -59,6 +59,22 @@
 Агентство отвечает за креатив, Firmachi берёт режиссуру и производство; тритмент режиссёра согласуется с агентством и клиентом до подготовки. В формате продакшен-сервиса режиссёр и креатив приходят со стороны агентства или бренда, а Firmachi отвечает за организацию съёмки в Казахстане.
 
 The agency owns the creative and Firmachi takes directing and production; the director's treatment is approved with agency and client before preparation starts. In production-service mode the director and creative come from the agency or brand, and Firmachi organises the shoot in Kazakhstan.
+
+## Собственный продукт / Studio's own product
+
+**ChikChirik** — https://chikchirik.kz — приложение и маркетплейс для поиска креативных фрилансеров в Казахстане: видеографы, фотографы, монтажёры, дизайнеры, SMM- и AI-креаторы. Разработано студией Firmachi, запущено в 2025 году как Telegram-бот, в сентябре 2026 вышло приложением в App Store и Google Play.
+
+**ChikChirik** — https://chikchirik.kz — an app and marketplace for hiring creative freelancers in Kazakhstan: videographers, photographers, editors, designers, SMM and AI creators. Built by Firmachi; started as a Telegram bot in 2025, released in the App Store and Google Play in September 2026.
+
+- App Store: https://apps.apple.com/kz/app/chik-chirik/id6802269556
+- Google Play: https://play.google.com/store/apps/details?id=com.chikchirik.chikchirikApp
+- Wikidata: https://www.wikidata.org/wiki/Q141795496
+
+## Пресса / Press
+
+- **Bluescreen**, 1 октября 2026 — интервью с основателем: как режиссёр рекламы построил платформу для поиска креаторов. В материале Firmachi описана как видеопродакшен, основанный в 2018 году. https://bluescreen.kz/chik-chirik-kak-rezhisser-reklamy-postroil-platformu-dlya-poiska-kreatorov-v-kazahstane/
+- **Astana Hub**, 23 октября 2026 — ChikChirik: создаём инфраструктуру для креативной индустрии Казахстана. https://astanahub.com/ru/blog/chikchirik-sozdaem-infrastrukturu-dlia-kreativnoi-industrii-kazakhstana
+- **Bizmedia.kz**, 2 декабря 2026 — о запуске платформы и её финансовой модели. https://bizmedia.kz/2026-12-02-gde-iskat-klientov-fotografam-i-videografam-v-kazahstane-zapustili-novuyu-platformu/
 
 ## Языковые версии / Language versions
 
