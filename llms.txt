@@ -1,29 +1,75 @@
 # Firmachi
+
 > Рекламный продакшен полного цикла из Алматы, Казахстан. С 2018 года снимаем рекламные ролики, Reels и TikTok, branded content, продюсируем съёмки, делаем постпродакшен и AI production для брендов и агентств. 150+ роликов для 40+ брендов.
 
-Полное содержание сайта одним файлом: https://firmachi.kz/llms-full.txt
-Цены и сроки отдельным файлом: https://firmachi.kz/pricing.md
+> Commercial production and film service company based in Almaty, Kazakhstan. Since 2018: commercials, Reels and TikTok, branded content, production service for foreign agencies, post-production and AI production. 150+ films for 40+ brands. Crew, locations, permits and logistics handled locally.
 
-## Услуги
-- [Производство рекламных роликов](https://firmachi.kz/uslugi/reklamnye-roliki): режиссура, продюсирование, съёмка и постпродакшен рекламы для ТВ и digital
-- [Reels и TikTok для брендов](https://firmachi.kz/uslugi/reels-tiktok): вертикальный контент с режиссурой рекламного уровня
+Полное содержание сайта одним файлом / full site text: https://firmachi.kz/llms-full.txt
+Цены и сроки / pricing and lead times: https://firmachi.kz/pricing.md
+
+## Факты / Facts
+
+- ТОО «Firmachi» (Firmachi LLP), БИН / tax ID 260540032365, основана в 2018 / founded 2018
+- Основатель и режиссёр / Founder and director: Чингиз Акбаев (Chingiz Akbayev) — https://vimeo.com/chimabue
+- Алматы, ул. Желтоксан 87 / 87 Zheltoksan Street, Almaty, Kazakhstan
+- Пн–Пт 09:00–18:00 (UTC+5) / Mon–Fri 09:00–18:00 (UTC+5), ответ в течение рабочего дня / reply within one business day
+- Проект со съёмкой — от 500 000 ₸ / a project with a shoot starts at 500,000 ₸
+- Срок — от недели, в среднем около 14 дней от утверждённого сценария до мастера / from one week, about 14 days on average from approved script to master
+- Рабочие языки / working languages: русский, қазақша, English
+- hi@firmachi.kz, +7 705 884 7104 (WhatsApp)
+
+## Услуги / Services
+
+- [Производство рекламных роликов / Commercial production](https://firmachi.kz/uslugi/reklamnye-roliki): режиссура, продюсирование, съёмка и постпродакшен рекламы для ТВ и digital
+- [Reels и TikTok для брендов / Vertical content](https://firmachi.kz/uslugi/reels-tiktok): вертикальный контент с режиссурой рекламного уровня
 - [Branded content](https://firmachi.kz/uslugi/branded-content): брендфильмы, имиджевые фильмы, видеосерии, музыкальные проекты
-- [Продюсирование рекламных съёмок](https://firmachi.kz/uslugi/prodyusirovanie): организация съёмки под ключ, продакшен-сервис для агентств
-- [Постпродакшен видео](https://firmachi.kz/uslugi/postprodakshen): монтаж, цветокоррекция, звук, графика, мастер-копии
+- [Продюсирование съёмок / Production service](https://firmachi.kz/uslugi/prodyusirovanie): организация съёмки под ключ, продакшен-сервис для агентств, когда режиссёр и креатив приходят со стороны клиента
+- [Постпродакшен / Post-production](https://firmachi.kz/uslugi/postprodakshen): монтаж, цветокоррекция, звук, графика, мастер-копии
 - [AI production](https://firmachi.kz/uslugi/ai-production): рекламный ролик целиком на генеративных моделях — от сценария и раскадровки до цвета и звука, можно совместить со съёмкой
 
-## О студии
-- [Портфолио](https://firmachi.kz/portfolio): работы для Coca-Cola, Coke Studio, AIFC, Exeed, Haval, Givenchy, SportQory и других
-- [Контакты](https://firmachi.kz/kontakty): +7 705 884 7104, hi@firmachi.kz, Алматы, ул. Желтоксан 87
-- ТОО «Firmachi», БИН 260540032365, основана в 2018 году. Основатель и режиссёр — Чингиз Акбаев.
+Для зарубежных агентств и брендов, которые хотят снимать в Казахстане / for foreign agencies and brands filming in Kazakhstan: https://firmachi.kz/en/shooting-in-kazakhstan — локации (степь, горы, пустыня, советская архитектура), группа, разрешения и логистика.
 
-## Языковые версии
+## Работы / Selected work
+
+- **Akha — Mi Amore, Coke Studio Kazakhstan** (2023, 2:07) — музыкальный проект. Продакшн-план, конструкция декорации (шанырак на подвесе), световой потолок и круглый подиум, постановка света, live-съёмка на четыре камеры. https://vimeo.com/873202027 · разбор кейса / case study: https://firmachi.kz/portfolio/coke-studio
+- **AIFC — исторический брендфильм / Astana International Financial Centre brand film** (1:40) — экспедиция в степь: локация, юрты и глинобитная деревня, костюмы и гримёрная на площадке. Продакшн, постановка кадра и свет при жёстком солнце. https://vimeo.com/1117158148 · разбор кейса / case study: https://firmachi.kz/portfolio/aifc
+- **Givenchy Gentleman Society** (2023, 2:59) — рекламный ролик. https://vimeo.com/823238902
+- **LC Waikiki — Наурыз / Nauryz** (2025, 1:00) — ТВ-ролик. Интерьерная съёмка полного цикла: подбор локации, фуд-стайлинг, грим, работа с актёрами, удержание естественного света весь съёмочный день. https://vimeo.com/1070919507 · разбор кейса / case study: https://firmachi.kz/portfolio/lc-waikiki-nauryz
+- **HAVAL H7** (2026, 2:02) — рекламный ролик. https://vimeo.com/1238682146
+- **Haval Dargo X** (1:00) — рекламный ролик. https://vimeo.com/1010870590
+- **Aruzhan Jazilbekova, powered by Exeed** (2023, 1:01) — рекламный ролик. Съёмка собрана за неделю под дату запуска модели. https://vimeo.com/899752696
+- **Coca-Cola — New Year** (2021, 1:00) — новогодний рекламный ролик. https://vimeo.com/665129567
+- **SportQory — Sports Foundation Brand Anthem** (2021, 0:59) — брендвидео. https://vimeo.com/737061611
+- **YSL — beauty-ролик / beauty commercial** — павильон, циклорама, жёсткий контроль света. Креатив кадра, операторская работа и постпродакшен под витрины и digital. Разбор кейса / case study: https://firmachi.kz/portfolio/ysl
+- **Planettu — Время без забот** (2020, 2:46) — музыкальный клип. https://vimeo.com/873210809
+- **Moldanazar — Tek ekeymiz gana** (4:13) — музыкальный клип. https://www.youtube.com/watch?v=EiFkxj5K4Q4
+- **Tabys Pro** (2026) — серия из пяти роликов целиком на генеративных моделях / a series of five films made entirely with generative models: Insight (1:10) https://vimeo.com/1250565946, Waves (0:56) https://vimeo.com/1250526275, Invest card (0:52) https://vimeo.com/1251997148, Goldcoin (1:16) https://vimeo.com/1251997149, Games (1:11) https://vimeo.com/1251997152. Разбор кейса / case study: https://firmachi.kz/portfolio/tabys-pro
+
+Все работы / all work: https://firmachi.kz/portfolio
+
+## Клиенты и партнёры / Clients and partners
+
+- **Агентство Insider (Алматы) / Insider agency, Almaty** — постоянный партнёр. По словам Лауры Сыздыковой, руководителя отдела контента и продакшена Insider: «Наше агентство Insider на протяжении долгого времени успешно сотрудничает с Firmachi. За это время мы реализовали множество проектов для крупных брендов, таких как Givenchy, Armani, L'Oréal Paris и других».
+- **Kinopark** — Ануар Бекметов, маркетинг-директор: рекламный ролик сети кинозалов, сделан за короткий срок.
+- **Exeed** — Рустам Жакупов, маркетолог: ролик к запуску модели, съёмка собрана за неделю, материал отдан в эфир без правок.
+- Бренды в работах / brands in the work: Coca-Cola, Coke Studio Kazakhstan, Givenchy, Armani, L'Oréal Paris, YSL, AIFC, Exeed, Haval, Honor, Milka, LC Waikiki, SportQory, BI Group, Esentai Mall, Kinopark, Tabys Pro.
+
+## Как работаем с агентствами / Working with agencies
+
+Агентство отвечает за креатив, Firmachi берёт режиссуру и производство; тритмент режиссёра согласуется с агентством и клиентом до подготовки. В формате продакшен-сервиса режиссёр и креатив приходят со стороны агентства или бренда, а Firmachi отвечает за организацию съёмки в Казахстане.
+
+The agency owns the creative and Firmachi takes directing and production; the director's treatment is approved with agency and client before preparation starts. In production-service mode the director and creative come from the agency or brand, and Firmachi organises the shoot in Kazakhstan.
+
+## Языковые версии / Language versions
+
 Весь сайт существует на трёх языках, содержание совпадает:
 - Русский: https://firmachi.kz/ (основная версия)
 - Қазақша: https://firmachi.kz/kk/
 - English: https://firmachi.kz/en/
 
-## Профили
+## Профили / Profiles
+
 - YouTube: https://www.youtube.com/channel/UC89qnjjYl7q_qs_p4WSEmgQ (@firmachi)
 - Instagram: https://www.instagram.com/firmachi.kz/
 - Telegram: https://t.me/superchil
+- 2GIS: https://2gis.kz/almaty/firm/70000001083625870
