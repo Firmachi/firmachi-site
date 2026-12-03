@@ -81,4 +81,11 @@ export const REELS = [
     poster: '/assets/reel-haval-h7.jpg',
     video: 'https://vimeo.com/1238682146?fl=pl&fe=sh',
   },
+  {
+    id: 'tabys-insight',
+    kicker: 'AI production',
+    title: 'Tabys Pro — Insight',
+    poster: '/assets/work/tabys-insight.jpg',
+    video: 'https://vimeo.com/1250565946?fl=pl&fe=sh',
+  },
 ];

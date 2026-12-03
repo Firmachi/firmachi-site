@@ -5,9 +5,9 @@
    поднимаете ключ разом в разметке и здесь, иначе вернувшийся посетитель получит
    новую разметку со старым модулем. Ровно так сломалась карусель 30.11.2026:
    одиннадцать слайдов против девяти записей в кэшированном reels.js. */
-import { REELS } from './reels.js?v=20261130b';
-import { createCarousel } from './carousel.js?v=20261130b';
-import { createPlayer } from './player.js?v=20261130b';
+import { REELS } from './reels.js?v=20261203';
+import { createCarousel } from './carousel.js?v=20261203';
+import { createPlayer } from './player.js?v=20261203';
 
 const reelsRoot = document.querySelector('[data-reels]');
 const playerRoot = document.querySelector('[data-player]');
