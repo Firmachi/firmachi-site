@@ -1,7 +1,13 @@
-/* The six featured reels on the home page carousel.
-   `video` is null for every entry: the design has no per-reel video URLs
-   wired up yet, so the player falls back to its "not uploaded" empty state.
-   Dropping a file path (or an embed URL) in here is all it takes to light up. */
+/* The reels in the home page carousel, in the order they appear there.
+   Twelve of them now, each with a real `video` URL, so the player opens the
+   film rather than its "not uploaded" empty state.
+
+   Two things to keep in step when you touch this file. The markup carries its
+   own <article data-reel> and <button data-dot> per entry on all three home
+   pages, so adding a reel here means adding a slide and a dot there too, plus
+   a VideoObject in that page's ItemList. And main.js imports this module with
+   a ?v= key: /scripts/* is cached immutable for a year, so an edit here that
+   does not come with a bumped key reaches nobody. */
 
 export const REELS = [
   {
