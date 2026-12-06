@@ -803,3 +803,43 @@ a:focus-visible {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%230a0a0a' stroke-width='1.5'/%3E%3C/svg%3E");
   background-repeat: no-repeat; background-position: right 18px center;
 }
+
+/* ---- Tap targets --------------------------------------------------------- */
+
+/* Navigation text sits on a 22px line, well under the 44px that Apple's and
+   Material's guidance ask of a touch target. Rather than make the header
+   taller, the hit area is grown with a transparent pseudo-element: the target
+   reaches 44px and nothing moves on screen. `inset` pins it to the link's own
+   width, so neighbours in a row are never covered. */
+.site-nav a,
+.lang-switch a,
+.site-footer__social a,
+.site-footer__brand,
+.site-footer__legal {
+  position: relative;
+}
+
+.site-nav a::after,
+.lang-switch a::after,
+.site-footer__social a::after,
+.site-footer__brand::after,
+.site-footer__legal::after {
+  content: '';
+  position: absolute;
+  inset: 50% 0 auto 0;
+  height: 44px;
+  transform: translateY(-50%);
+}
+
+/* The footer columns stack vertically, so a 44px overlay would spill into the
+   link above and below and steal its clicks. Here the height is real and the
+   12px gap is folded into it: same rhythm on screen, no overlapping targets. */
+.site-footer__col {
+  gap: 0;
+}
+
+.site-footer__col a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
