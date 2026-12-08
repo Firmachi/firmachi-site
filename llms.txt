@@ -6,6 +6,7 @@
 
 Полное содержание сайта одним файлом / full site text: https://firmachi.kz/llms-full.txt
 Цены и сроки / pricing and lead times: https://firmachi.kz/pricing.md
+Калькулятор сметы / budget calculator: https://firmachi.kz/kalkulyator
 
 ## Факты / Facts
 
@@ -14,6 +15,8 @@
 - Алматы, ул. Желтоксан 87 / 87 Zheltoksan Street, Almaty, Kazakhstan
 - Пн–Пт 09:00–18:00 (UTC+5) / Mon–Fri 09:00–18:00 (UTC+5), ответ в течение рабочего дня / reply within one business day
 - Проект со съёмкой — от 500 000 ₸ / a project with a shoot starts at 500,000 ₸
+- Полный рекламный продакшен (одна смена, ролик до двух минут, режиссёр, оператор, арт-департамент, грим, костюмы, три языка) — около 13 340 000 ₸ с НДС / a full commercial production comes to about 13,340,000 ₸ incl. VAT
+- К смете добавляются непредвиденные 2%, продюсерский сбор 15% и НДС 16%; смена — 12 часов, переработка 3 000 ₸ в час за человека; права — all rights all media на 1 год по Казахстану / contingency 2%, production fee 15% and VAT 16% are added; a shoot day is 12 hours, overtime 3,000 ₸ per hour per person; rights are all media for one year in Kazakhstan
 - Срок — от недели, в среднем около 14 дней от утверждённого сценария до мастера / from one week, about 14 days on average from approved script to master
 - Рабочие языки / working languages: русский, қазақша, English
 - hi@firmachi.kz, +7 705 884 7104 (WhatsApp)
@@ -26,6 +29,8 @@
 - [Продюсирование съёмок / Production service](https://firmachi.kz/uslugi/prodyusirovanie): организация съёмки под ключ, продакшен-сервис для агентств, когда режиссёр и креатив приходят со стороны клиента
 - [Постпродакшен / Post-production](https://firmachi.kz/uslugi/postprodakshen): монтаж, цветокоррекция, звук, графика, мастер-копии
 - [AI production](https://firmachi.kz/uslugi/ai-production): рекламный ролик целиком на генеративных моделях — от сценария и раскадровки до цвета и звука, можно совместить со съёмкой
+
+Онлайн-калькулятор сметы на тех же статьях и ставках, что в рабочих сметах студии, с подсказками, на чём можно сэкономить и на чём экономия видна на экране / an online budget calculator built from the studio’s real estimates, with hints on where to spend less and where cutting shows on screen: https://firmachi.kz/kalkulyator
 
 Для зарубежных агентств и брендов, которые хотят снимать в Казахстане / for foreign agencies and brands filming in Kazakhstan: https://firmachi.kz/en/shooting-in-kazakhstan — локации (степь, горы, пустыня, советская архитектура), группа, разрешения и логистика.
 
