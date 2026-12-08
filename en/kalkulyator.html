@@ -257,7 +257,7 @@
 <link rel="mask-icon" href="../assets/favicon.svg" color="#b8402c">
 
 <link rel="stylesheet" href="../styles/tokens.css?v=20261203b">
-<link rel="stylesheet" href="../styles/base.css?v=20261208">
+<link rel="stylesheet" href="../styles/base.css?v=20261208b">
 <link rel="stylesheet" href="../styles/motion.css?v=20261203b">
 
 <script>
@@ -288,6 +288,7 @@
   .k-card p { font-size: 12.5px; line-height: 1.55; color: var(--paper-62); margin: 20px 0 0 }
   .k-sec { padding: 64px 8px }
   .k-sec--alt { background: var(--warm-white); border-radius: 24px; padding: 56px 40px }
+  .k-sec--top { padding-top: 44px }
   .k-h2 { font-size: clamp(26px, 2.8vw, 38px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; margin: 0 0 14px }
   .k-sub { font-size: 16px; line-height: 1.65; color: var(--ink-62); max-width: 68ch; margin: 0 0 36px }
   .k-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; counter-reset: s }
@@ -332,6 +333,7 @@
     <nav class="site-nav" aria-label="Main navigation">
       <a href="./">Home</a>
       <a href="./uslugi">Services</a>
+      <a href="./kalkulyator" aria-current="page">Calculator</a>
       <a href="./portfolio">Portfolio</a>
       <a href="./kontakty">Contacts</a>
     </nav>
@@ -342,24 +344,20 @@
     </a>
   </header>
 
-  <!-- ---- Hero ------------------------------------------------------------ -->
-  <section class="k-hero k-hero--slim" data-reveal-group>
-    <div>
-      <h1 class="k-h1" data-split>What a film costs to shoot</h1>
-      <p class="k-lead">Worked out from the same rates the studio puts in a real budget. You can send the estimate straight to a producer — they come back with a real budget the same working day.</p>
-    </div>
-  </section>
-
   <!-- ---- Calculator ------------------------------------------------------ -->
-  <section class="k-sec" id="kalkulyator">
-    <h2 class="k-h2">Answer three questions and see the cost</h2>
-    <p class="k-sub">Every format opens up to show what goes into the figure.</p>
-
+  <section class="k-sec k-sec--top" id="kalkulyator">
     <div class="calc-quick" data-calc
          data-contingency="0.02" data-fee="0.15" data-vat="0.16" data-currency="₸"
          data-word-remove="Drop" data-word-instead="instead of" data-word-oneshift="Shoot it all in one day"
          data-word-lowercase="off" data-word-quote-open="&ldquo;" data-word-quote-close="&rdquo;"
          data-brief-title="Estimate from the firmachi.kz calculator" data-brief-total="Preliminary" data-brief-tbd="Quoted per project">
+      <div class="calc-quick__head">
+        <h1 class="k-h1" data-split>What a film costs to shoot</h1>
+        <p class="k-lead">Answer three questions and see the cost. Worked out from the same rates the studio puts in a real budget.</p>
+        <p class="k-sub">Every format opens up to show what goes into the figure. Send the estimate straight to a producer and they come back with a real budget the same working day.</p>
+      </div>
+
+      <div class="calc-quick__fields">
         <div class="calc-project">
           <label for="calc-project-name">Project or brand</label>
           <input id="calc-project-name" type="text" maxlength="120" autocomplete="organization"
@@ -557,6 +555,8 @@
             <button type="button" class="calc-chip" data-calc-chip data-chip-is="post-music" data-chip-on="post-music post-musician" data-chip-off="!post-music !post-musician" aria-pressed="false">Original music</button>
           </div>
         </fieldset>
+
+      </div>
 
       <aside class="calc-result" aria-label="Approximate budget, incl. VAT">
         <div class="calc-result__main">

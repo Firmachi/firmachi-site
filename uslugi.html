@@ -218,7 +218,7 @@
 <link rel="mask-icon" href="./assets/favicon.svg" color="#b8402c">
 
 <link rel="stylesheet" href="./styles/tokens.css?v=20261203b">
-<link rel="stylesheet" href="./styles/base.css?v=20261206">
+<link rel="stylesheet" href="./styles/base.css?v=20261208b">
 <link rel="stylesheet" href="./styles/motion.css?v=20261203b">
 
 <script>
@@ -268,6 +268,7 @@
     <nav class="site-nav" aria-label="Основная навигация">
       <a href="./">Главная</a>
       <a href="./uslugi" aria-current="page">Услуги</a>
+      <a href="./kalkulyator">Калькулятор</a>
       <a href="./portfolio">Портфолио</a>
       <a href="./kontakty">Контакты</a>
     </nav>
@@ -322,6 +323,39 @@
       <img decoding="async" src="./assets/brands/ink/milka.webp" alt="Milka" style="height:20px;width:auto;opacity:0.68;flex-shrink:0">
       <img decoding="async" src="./assets/brands/ink/aifc.webp" alt="AIFC" style="height:17px;width:auto;opacity:0.68;flex-shrink:0">
       <img decoding="async" src="./assets/brands/ink/bi-group.webp" alt="BI Group" style="height:17px;width:auto;opacity:0.68;flex-shrink:0">
+    </div>
+  </section>
+
+  <!-- ---- Калькулятор ---------------------------------------------------- -->
+  <section style="padding:96px 8px 0">
+    <div data-reveal style="background:var(--off-black);color:var(--white);border-radius:24px;padding:40px">
+      <div style="display:flex;gap:48px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between">
+        <div style="flex:1 1 420px;min-width:0">
+          <h2 data-split style="font-size:clamp(26px,2.6vw,36px);font-weight:600;line-height:1.1;margin-bottom:14px;max-width:24ch">Посчитайте смету сами, до разговора с продюсером</h2>
+          <p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,0.68);max-width:62ch;margin-bottom:24px">Три вопроса — и вы видите примерный бюджет. Считается по нашим рабочим сметам: те же статьи, те же ставки, надбавки и НДС уже внутри. Дальше одна кнопка — расчёт уходит продюсеру, и он возвращает настоящую смету в тот же рабочий день.</p>
+          <a class="beam cta-glow" href="./kalkulyator">
+            <span class="beam__sweep" aria-hidden="true"></span>
+            <span class="beam__label beam__label--sm">Открыть калькулятор ↗</span>
+          </a>
+        </div>
+        <div style="flex:0 1 300px;display:grid;gap:18px">
+          <div>
+            <div class="mono" style="font-size:26px;font-weight:600;line-height:1">от 500 000 ₸</div>
+            <div style="border-top:1px dotted rgba(255,255,255,0.28);margin:10px 0 8px"></div>
+            <div style="font-size:13px;line-height:1.5;color:rgba(255,255,255,0.62)">Минимальный проект со съёмкой: оператор, световой комплект, один ролик.</div>
+          </div>
+          <div>
+            <div class="mono" style="font-size:26px;font-weight:600;line-height:1">≈ 13,3 млн ₸</div>
+            <div style="border-top:1px dotted rgba(255,255,255,0.28);margin:10px 0 8px"></div>
+            <div style="font-size:13px;line-height:1.5;color:rgba(255,255,255,0.62)">Полный рекламный продакшен: одна смена, ролик до двух минут, с НДС.</div>
+          </div>
+          <div>
+            <div class="mono" style="font-size:26px;font-weight:600;line-height:1">×10</div>
+            <div style="border-top:1px dotted rgba(255,255,255,0.28);margin:10px 0 8px"></div>
+            <div style="font-size:13px;line-height:1.5;color:rgba(255,255,255,0.62)">Разница в цене между вторым съёмочным днём и вторым роликом из той же смены.</div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -435,39 +469,6 @@
         <div style="border-top:1px dotted var(--ink-32);margin:16px 0 12px"></div>
         <div style="font-size:15px;font-weight:600;margin-bottom:8px">Лет на рынке</div>
         <div style="font-size:13px;line-height:1.5;color:var(--ink-55)">Команда, которая держит контроль качества на каждом этапе.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ---- Калькулятор ---------------------------------------------------- -->
-  <section style="padding:96px 8px 0">
-    <div data-reveal style="background:var(--off-black);color:var(--white);border-radius:24px;padding:40px">
-      <div style="display:flex;gap:48px;flex-wrap:wrap;align-items:flex-start;justify-content:space-between">
-        <div style="flex:1 1 420px;min-width:0">
-          <h2 data-split style="font-size:clamp(26px,2.6vw,36px);font-weight:600;line-height:1.1;margin-bottom:14px;max-width:24ch">Посчитайте смету сами, до разговора с продюсером</h2>
-          <p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,0.68);max-width:62ch;margin-bottom:24px">Три вопроса — и вы видите примерный бюджет. Считается по нашим рабочим сметам: те же статьи, те же ставки, надбавки и НДС уже внутри. Дальше одна кнопка — расчёт уходит продюсеру, и он возвращает настоящую смету в тот же рабочий день.</p>
-          <a class="beam cta-glow" href="./kalkulyator">
-            <span class="beam__sweep" aria-hidden="true"></span>
-            <span class="beam__label beam__label--sm">Открыть калькулятор ↗</span>
-          </a>
-        </div>
-        <div style="flex:0 1 300px;display:grid;gap:18px">
-          <div>
-            <div class="mono" style="font-size:26px;font-weight:600;line-height:1">от 500 000 ₸</div>
-            <div style="border-top:1px dotted rgba(255,255,255,0.28);margin:10px 0 8px"></div>
-            <div style="font-size:13px;line-height:1.5;color:rgba(255,255,255,0.62)">Минимальный проект со съёмкой: оператор, световой комплект, один ролик.</div>
-          </div>
-          <div>
-            <div class="mono" style="font-size:26px;font-weight:600;line-height:1">≈ 13,3 млн ₸</div>
-            <div style="border-top:1px dotted rgba(255,255,255,0.28);margin:10px 0 8px"></div>
-            <div style="font-size:13px;line-height:1.5;color:rgba(255,255,255,0.62)">Полный рекламный продакшен: одна смена, ролик до двух минут, с НДС.</div>
-          </div>
-          <div>
-            <div class="mono" style="font-size:26px;font-weight:600;line-height:1">×10</div>
-            <div style="border-top:1px dotted rgba(255,255,255,0.28);margin:10px 0 8px"></div>
-            <div style="font-size:13px;line-height:1.5;color:rgba(255,255,255,0.62)">Разница в цене между вторым съёмочным днём и вторым роликом из той же смены.</div>
-          </div>
-        </div>
       </div>
     </div>
   </section>

@@ -972,12 +972,42 @@ a:focus-visible {
 /* Человек приходит за суммой, а не за сметой. Поэтому на виду только выбор
    формата, два счётчика и несколько тумблеров; построчный расчёт живёт в
    <details> ниже и управляется теми же полями. */
-/* Ширину ограничиваем у быстрых шагов, а не у корня: подробный расчёт внутри
-   раскрывается на всю секцию, иначе левая колонка сметы сжимается до нечитаемой. */
-.calc-quick > .calc-step,
-.calc-quick > .calc-result,
-.calc-quick > .calc-more > summary { max-width: 860px; }
+/* Макет: на широком экране вопросы слева, сумма липнет справа и видна с первого
+   экрана. Узко — всё в одну колонку с читаемой шириной строки. Подробный расчёт
+   всегда во всю ширину, иначе левая колонка сметы сжимается до нечитаемой. */
 .calc-quick .calc-step { border-top-color: var(--ink-12); }
+.calc-quick__head { margin-bottom: 10px; }
+.calc-quick__head .k-h1 { margin-bottom: 20px; }
+.calc-quick__head .k-sub { margin-bottom: 0; }
+
+@media (max-width: 1139px) {
+  .calc-quick__head,
+  .calc-quick__fields,
+  .calc-quick > .calc-result,
+  .calc-quick > .calc-more > summary { max-width: 860px; }
+}
+
+@media (min-width: 1140px) {
+  .calc-quick {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(330px, 400px);
+    column-gap: 56px;
+    align-items: start;
+  }
+  .calc-quick__head { grid-column: 1; grid-row: 1; }
+  .calc-quick__fields { grid-column: 1; grid-row: 2; }
+  .calc-quick > .calc-result {
+    grid-column: 2; grid-row: 1 / span 2;
+    position: sticky; top: 20px;
+    grid-template-columns: 1fr; gap: 24px; margin-top: 0; padding: 28px;
+  }
+  /* В колонке 400px крупная цифра главной страницы не помещается: сумма
+     набирается по ширине карточки, а не по ширине экрана. */
+  .calc-quick > .calc-result .calc-result__total { font-size: clamp(30px, 2.4vw, 40px); }
+  .calc-quick > .calc-result .calc-result__note,
+  .calc-quick > .calc-result .calc-lead__note { font-size: 12.5px; }
+  .calc-quick > .calc-more { grid-column: 1 / -1; grid-row: 3; }
+}
 
 .calc-chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .calc-chip {
@@ -1081,8 +1111,7 @@ a:focus-visible {
 .calc-lead__status[data-kind="ok"] { color: var(--sand); }
 .calc-lead__status[data-kind="error"] { color: #ff9a8a; }
 
-.calc-more { margin-top: 28px; border-top: 1px solid var(--ink-12); padding-top: 18px; max-width: 860px; }
-.calc-more[open] { max-width: none; }
+.calc-more { margin-top: 28px; border-top: 1px solid var(--ink-12); padding-top: 18px; }
 .calc-more > summary {
   cursor: pointer; list-style: none; font-size: 15px; font-weight: 500; color: var(--ink-62);
   display: inline-flex; align-items: center; gap: 10px; padding: 6px 0;

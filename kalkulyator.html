@@ -257,7 +257,7 @@
 <link rel="mask-icon" href="./assets/favicon.svg" color="#b8402c">
 
 <link rel="stylesheet" href="./styles/tokens.css?v=20261203b">
-<link rel="stylesheet" href="./styles/base.css?v=20261208">
+<link rel="stylesheet" href="./styles/base.css?v=20261208b">
 <link rel="stylesheet" href="./styles/motion.css?v=20261203b">
 
 <script>
@@ -288,6 +288,7 @@
   .k-card p { font-size: 12.5px; line-height: 1.55; color: var(--paper-62); margin: 20px 0 0 }
   .k-sec { padding: 64px 8px }
   .k-sec--alt { background: var(--warm-white); border-radius: 24px; padding: 56px 40px }
+  .k-sec--top { padding-top: 44px }
   .k-h2 { font-size: clamp(26px, 2.8vw, 38px); line-height: 1.1; letter-spacing: -0.02em; font-weight: 600; margin: 0 0 14px }
   .k-sub { font-size: 16px; line-height: 1.65; color: var(--ink-62); max-width: 68ch; margin: 0 0 36px }
   .k-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; counter-reset: s }
@@ -332,6 +333,7 @@
     <nav class="site-nav" aria-label="Основная навигация">
       <a href="./">Главная</a>
       <a href="./uslugi">Услуги</a>
+      <a href="./kalkulyator" aria-current="page">Калькулятор</a>
       <a href="./portfolio">Портфолио</a>
       <a href="./kontakty">Контакты</a>
     </nav>
@@ -342,23 +344,19 @@
     </a>
   </header>
 
-  <!-- ---- Hero ------------------------------------------------------------ -->
-  <section class="k-hero k-hero--slim" data-reveal-group>
-    <div>
-      <h1 class="k-h1" data-split>Сколько стоит снять ролик</h1>
-      <p class="k-lead">Считаем по тем же расценкам, по которым студия выставляет настоящую смету. Расчёт можно сразу отправить продюсеру — он вернёт настоящую смету в тот же рабочий день.</p>
-    </div>
-  </section>
-
   <!-- ---- Калькулятор ----------------------------------------------------- -->
-  <section class="k-sec" id="kalkulyator">
-    <h2 class="k-h2">Ответьте на три вопроса — и увидите стоимость</h2>
-    <p class="k-sub">В каждом формате можно раскрыть список и посмотреть, что входит в сумму.</p>
-
+  <section class="k-sec k-sec--top" id="kalkulyator">
     <div class="calc-quick" data-calc
          data-contingency="0.02" data-fee="0.15" data-vat="0.16" data-currency="₸"
          data-word-remove="Убрать" data-word-instead="вместо" data-word-oneshift="Снять всё за одну смену"
          data-brief-title="Расчёт с калькулятора firmachi.kz" data-brief-total="Предварительно" data-brief-tbd="Считается под задачу">
+      <div class="calc-quick__head">
+        <h1 class="k-h1" data-split>Сколько стоит снять ролик</h1>
+        <p class="k-lead">Ответьте на три вопроса — и увидите стоимость. Считаем по тем же расценкам, по которым студия выставляет настоящую смету.</p>
+        <p class="k-sub">В каждом формате можно раскрыть список и посмотреть, что входит в сумму. Расчёт можно сразу отправить продюсеру — он вернёт настоящую смету в тот же рабочий день.</p>
+      </div>
+
+      <div class="calc-quick__fields">
         <div class="calc-project">
           <label for="calc-project-name">Проект или бренд</label>
           <input id="calc-project-name" type="text" maxlength="120" autocomplete="organization"
@@ -556,6 +554,8 @@
             <button type="button" class="calc-chip" data-calc-chip data-chip-is="post-music" data-chip-on="post-music post-musician" data-chip-off="!post-music !post-musician" aria-pressed="false">Авторская музыка</button>
           </div>
         </fieldset>
+
+      </div>
 
       <aside class="calc-result" aria-label="Примерный бюджет">
         <div class="calc-result__main">
