@@ -1,0 +1,269 @@
+/* Стеклянный слой калькулятора.
+
+   Подключается только тремя страницами /kalkulyator — остальным 47 он не нужен,
+   поэтому живёт отдельным файлом, а не в base.css. Ничего из base.css не
+   переписывается «снизу»: все правила здесь либо scoped в .calc-quick, либо
+   работают только когда scripts/calc-art.js добавил в карточку .calc-glass__pane.
+   Без JS страница остаётся ровно такой, какой была: плоские карточки на белом.
+
+   Идея: калькулятор — предмет на столе. Стол тёплый, в мелкую точку, с тремя
+   цветными пятнами фирменной палитры. Карточки на нём — молочное стекло: они
+   размывают стол под собой (backdrop-filter), ловят верхний блик (внутренняя
+   белая линия) и приподнимаются на пружине под курсором. Карточка с суммой —
+   обратная сторона того же приёма: под дымчатым стеклом лежит сгенерированная
+   жидкая графика, а блик на стекле ходит за курсором. */
+
+.calc-quick {
+  --g-fill: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.36) 100%);
+  --g-fill-on: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(239, 234, 226, 0.76) 100%);
+  --g-blur: blur(16px) saturate(1.5);
+  --g-rim: inset 0 1px 0 rgba(255, 255, 255, 0.92), 0 0 0 0.5px var(--ink-10);
+  --g-rim-on: inset 0 1px 0 rgba(255, 255, 255, 0.96), 0 0 0 1px var(--red-clay);
+  /* Тень короткая и с большим отрицательным spread нарочно: длинная ложилась
+     на подписи под карточкой и роняла их контраст с 4.6 до 4.1. */
+  --g-cast: 0 8px 20px -16px rgba(10, 12, 20, 0.26);
+  --g-cast-hi: 0 16px 30px -20px rgba(10, 12, 20, 0.34);
+  /* Пружина: короткий перелёт за цель и возврат. Обычный ease-out на подъёме
+     карточки читается как «съехала», эта кривая — как «поднялась». */
+  --g-spring: cubic-bezier(0.34, 1.36, 0.5, 1);
+}
+
+/* ---- Стол ---------------------------------------------------------------- */
+
+.calc-quick {
+  position: relative;
+  isolation: isolate;
+  border-radius: var(--radius-lg);
+  padding: 44px 40px 40px;
+  /* Последний слой — не --warm-white целиком, а его 62-процентная заливка над
+     --white: сплошной тёплый фон под шапкой уводил страницу в коричневое. */
+  background:
+    radial-gradient(var(--ink-08) 1.05px, transparent 1.45px) 0 0 / 22px 22px,
+    radial-gradient(44% 20% at 16% 24%, rgba(61, 118, 136, 0.16), transparent 64%),
+    radial-gradient(50% 22% at 78% 52%, rgba(184, 64, 44, 0.13), transparent 62%),
+    radial-gradient(46% 24% at 6% 76%, rgba(201, 163, 116, 0.22), transparent 64%),
+    radial-gradient(40% 18% at 92% 94%, rgba(61, 118, 136, 0.13), transparent 62%),
+    linear-gradient(rgba(239, 234, 226, 0.45), rgba(239, 234, 226, 0.45)),
+    var(--white);
+}
+
+/* Разделители между шагами на тёплом столе темнее, чем нужно. */
+.calc-quick .calc-step { border-top-color: var(--ink-08); }
+
+/* --ink-45 в tokens.css выставлен впритык к 4.5:1 на --white и --warm-white.
+   Стол темнее обоих — на нём самые мелкие подписи проваливались до 4.2:1,
+   поэтому здесь они берут тон на ступень темнее. */
+.calc-quick .calc-project__note,
+.calc-quick .calc-count__note { color: var(--ink-62); }
+
+/* ---- Молочное стекло: формат, чипы, поля --------------------------------- */
+
+/* Стекло в двух вариантах. С размытием подложки — только крупные поверхности:
+   пять карточек формата, поля ввода и ключ «показать расчёт». Мелочь (чипы и
+   56 строк сметы) получает ту же полупрозрачную заливку и кант, но без
+   backdrop-filter: на экране их под семьдесят, а каждый такой слой стоит
+   отдельного прохода композитора — на слабой машине это видно по прокрутке.
+   В пятне 15 × 40 px размытие подложки всё равно не прочитывается. */
+.calc-quick .calc-optwrap,
+.calc-quick .calc-chip,
+.calc-quick .calc-project input,
+.calc-quick .calc-count input,
+.calc-quick .calc__grid .calc-opt,
+.calc-quick > .calc-more > summary {
+  border: 0;
+  background: var(--g-fill);
+  box-shadow: var(--g-rim), var(--g-cast);
+  transition:
+    transform 0.5s var(--g-spring),
+    box-shadow 0.3s var(--ease-out),
+    background 0.3s var(--ease-out);
+}
+
+.calc-quick .calc-optwrap,
+.calc-quick .calc-project input,
+.calc-quick .calc-count input,
+.calc-quick > .calc-more > summary {
+  -webkit-backdrop-filter: var(--g-blur);
+  backdrop-filter: var(--g-blur);
+}
+
+.calc-quick .calc-optwrap { border-radius: 18px; }
+
+/* Строка сметы: подъём короче, чем у карточки формата — иначе список из 56
+   штук дёргается под курсором, пока человек ведёт его к нужной галочке. */
+.calc-quick .calc__grid .calc-opt:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--g-rim), var(--g-cast-hi);
+}
+.calc-quick .calc__grid .calc-opt:has(input:checked) {
+  background: var(--g-fill-on);
+  box-shadow: var(--g-rim-on), var(--g-cast);
+}
+
+.calc-quick .calc-optwrap:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--g-rim), var(--g-cast-hi);
+}
+.calc-quick .calc-optwrap:has(input:checked) {
+  background: var(--g-fill-on);
+  box-shadow: var(--g-rim-on), var(--g-cast-hi);
+}
+/* Пунктир «что входит» внутри стекла — почти невидимая линия, иначе он спорит
+   с верхним бликом карточки. */
+.calc-quick .calc-opt__more { border-top-color: var(--ink-10); }
+
+.calc-quick .calc-chip:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--g-rim), 0 14px 24px -12px rgba(10, 12, 20, 0.34);
+}
+.calc-quick .calc-chip:active {
+  transform: translateY(0) scale(0.97);
+  transition-duration: 0.12s;
+}
+.calc-quick .calc-chip[aria-pressed="true"] {
+  background: var(--g-fill-on);
+  box-shadow: var(--g-rim-on), 0 12px 22px -12px rgba(184, 64, 44, 0.45);
+}
+.calc-quick .calc-chip::before { border-color: var(--ink-32); }
+
+.calc-quick .calc-project input:focus-visible,
+.calc-quick .calc-count input:focus-visible {
+  outline: none;
+  box-shadow: var(--g-rim-on), var(--g-cast);
+}
+
+.calc-quick > .calc-more { border-top-color: var(--ink-10); }
+.calc-quick > .calc-more > summary {
+  border-radius: var(--radius-pill);
+  padding: 12px 22px;
+  color: var(--black);
+}
+.calc-quick > .calc-more > summary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--g-rim), var(--g-cast-hi);
+}
+
+/* ---- Дымчатое стекло: карточка с суммой ---------------------------------- */
+
+/* Оба слоя добавляет scripts/calc-art.js. Пока их нет, карточка остаётся
+   плоской чёрной — ровно тем, чем была.
+
+   Про position: графике нужен контекст позиционирования, но перебивать им
+   липкость из base.css нельзя. Поэтому .calc-result получает relative с той же
+   специфичностью, что и в base.css (выигрывает порядком подключения), а
+   медиазапрос ниже возвращает sticky — ровно там же, где его ставит base.css.
+   .calc-sum не трогаем совсем: она и так sticky, а под 1080px — static. */
+.calc-result { position: relative; }
+@media (min-width: 1140px) {
+  .calc-quick > .calc-result { position: sticky; }
+}
+.calc-result,
+.calc-sum {
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* Графику размываем прямо на холсте, а не через backdrop-filter у стекла:
+   позади стекла всё равно нет ничего, кроме этого холста, результат пиксель в
+   пиксель тот же, а проходов композитора на один меньше. scale прячет мягкие
+   прозрачные края, которые оставляет blur. */
+.calc-glass__art {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  filter: blur(16px);
+  transform: scale(1.12);
+  opacity: 0;
+  transition: opacity 0.7s var(--ease-out);
+}
+.calc-glass__art[data-ready] { opacity: 1; }
+
+.calc-glass__pane {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  /* Первый слой — блик: его центр ведёт курсор через --gx/--gy. Второй —
+     затемнение снизу вверх, оно держит контраст цифры и подписи. */
+  background:
+    radial-gradient(
+      460px 340px at calc(50% + var(--gx, 0) * 44%) calc(24% + var(--gy, 0) * 36%),
+      rgba(246, 244, 240, 0.17),
+      rgba(246, 244, 240, 0) 70%
+    ),
+    linear-gradient(180deg, rgba(10, 10, 10, 0.44) 0%, rgba(10, 10, 10, 0.68) 42%, rgba(10, 10, 10, 0.88) 100%);
+  box-shadow: inset 0 1px 0 rgba(246, 244, 240, 0.22);
+}
+
+.calc-result > :not(.calc-glass__art):not(.calc-glass__pane),
+.calc-sum > :not(.calc-glass__art):not(.calc-glass__pane) {
+  position: relative;
+  z-index: 2;
+}
+
+/* Под графикой фон перестал быть ровным --off-black, поэтому мелкий текст на
+   карточке подтянут на пару ступеней — проверено по контрасту к самому
+   светлому пикселю, который под ним оказывается. */
+.calc-result:has(> .calc-glass__pane) .calc-result__label,
+.calc-sum:has(> .calc-glass__pane) .calc-sum__label { color: var(--paper-78); }
+.calc-result:has(> .calc-glass__pane) .calc-result__note,
+.calc-result:has(> .calc-glass__pane) .calc-lead__note,
+.calc-result:has(> .calc-glass__pane) .calc-lead__f,
+.calc-sum:has(> .calc-glass__pane) .calc-sum__caveat { color: var(--paper-78); }
+/* Эти две строки на плоском чёрном давали 11:1, а над самым светлым местом
+   графики опускались до 4.5 — у самой границы. Поднимаем с запасом. */
+.calc-result:has(> .calc-glass__pane) .calc-result__groups { color: rgba(246, 244, 240, 0.93); }
+.calc-sum:has(> .calc-glass__pane) .calc-sum__group { color: var(--paper-78); }
+
+/* Поля заявки внутри дымчатого стекла: та же логика, что у молочного, только
+   светится не белым, а бумажным. */
+.calc-result:has(> .calc-glass__pane) .calc-lead__f input {
+  border-color: rgba(246, 244, 240, 0.2);
+  box-shadow: inset 0 1px 0 rgba(246, 244, 240, 0.1);
+}
+
+/* ---- Без backdrop-filter ------------------------------------------------- */
+
+/* Firefox до 103 и старые WebKit: вместо размытия подложки даём стеклу
+   непрозрачную заливку, а графику под суммой размываем самим фильтром. */
+@supports not ((backdrop-filter: blur(2px)) or (-webkit-backdrop-filter: blur(2px))) {
+  .calc-quick .calc-optwrap,
+  .calc-quick .calc-project input,
+  .calc-quick .calc-count input,
+  .calc-quick > .calc-more > summary {
+    background: var(--white);
+  }
+}
+
+/* ---- Узкие экраны -------------------------------------------------------- */
+
+@media (max-width: 980px) {
+  .calc-quick { padding: 32px 24px 28px; }
+}
+@media (max-width: 720px) {
+  .calc-quick {
+    padding: 24px 16px 22px;
+    border-radius: var(--radius-md);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .calc-quick .calc-optwrap,
+  .calc-quick .calc-chip,
+  .calc-quick .calc-project input,
+  .calc-quick .calc-count input,
+  .calc-quick .calc__grid .calc-opt,
+  .calc-quick > .calc-more > summary,
+  .calc-glass__art {
+    transition: none;
+  }
+  .calc-quick .calc-optwrap:hover,
+  .calc-quick .calc-chip:hover,
+  .calc-quick .calc-chip:active,
+  .calc-quick .calc__grid .calc-opt:hover,
+  .calc-quick > .calc-more > summary:hover {
+    transform: none;
+  }
+}
