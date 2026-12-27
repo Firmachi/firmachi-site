@@ -254,6 +254,15 @@
     .f-item summary span { font-weight:400; color:var(--red-clay); transition:transform .2s }
     .f-item[open] summary span { transform:rotate(45deg) }
     .f-a { padding:0 0 24px; font-size:16px; line-height:1.65; color:var(--ink-62); max-width:68ch }
+    .fx-table { width:100%; border-collapse:collapse; max-width:900px }
+    .fx-table th, .fx-table td { text-align:left; padding:15px 16px 15px 0; border-bottom:1px solid var(--ink-12); font-size:15px; line-height:1.6; vertical-align:top }
+    .fx-table th { width:32%; font-weight:600; color:var(--black) }
+    .fx-table td { color:var(--ink-70) }
+    @media (max-width: 680px) {
+      .fx-table th, .fx-table td { display:block; width:auto; border-bottom:0; padding:0 }
+      .fx-table th { padding-top:18px }
+      .fx-table td { padding-bottom:18px; border-bottom:1px solid var(--ink-12) }
+    }
   </style>
 </head>
 
@@ -358,6 +367,59 @@
         </div>
       </div>
     </div>
+  </section>
+
+  <!-- ---- Facts for international clients ----------------------------------- -->
+  <section style="padding:110px 8px 0">
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:26px">
+      <span style="width:12px;height:12px;background:var(--red-clay);border-radius:2px;display:block"></span>
+      <h2 style="font-size:13px;color:var(--ink-60);font-weight:var(--weight-regular)">Working with us from abroad</h2>
+    </div>
+    <p data-reveal style="font-size:17px;line-height:1.65;color:var(--ink-70);max-width:68ch;margin-bottom:34px">Firmachi is a full-cycle production company based in Almaty, Kazakhstan, working since 2018. We produce commercials for Kazakh brands and act as the local production company for agencies and advertisers shooting in Kazakhstan.</p>
+    <table class="fx-table" data-reveal>
+      <tbody>
+        <tr>
+          <th scope="row">Based in</th>
+          <td>Almaty, Kazakhstan. Working since 2018.</td>
+        </tr>
+        <tr>
+          <th scope="row">Languages on set</th>
+          <td>The crew works in Kazakh, Russian and English.</td>
+        </tr>
+        <tr>
+          <th scope="row">Track record</th>
+          <td>More than 150 films for over 40 brands, among them Coca-Cola, Givenchy, Haval, Exeed, LC Waikiki, YSL and the AIFC.</td>
+        </tr>
+        <tr>
+          <th scope="row">Scope</th>
+          <td>Script, producing, casting, locations, shooting and post-production in one team, under one contract.</td>
+        </tr>
+        <tr>
+          <th scope="row">Language versions</th>
+          <td>Three language versions of one film are part of the standard full-production estimate, not an extra.</td>
+        </tr>
+        <tr>
+          <th scope="row">Budget</th>
+          <td>Published, not on request. From 500,000 &#8376; for a minimum shoot; around 13,300,000 &#8376; for a full commercial production of a film up to two minutes, VAT included. The <a href="./kalkulyator" style="border-bottom:1px dotted var(--ink-40)">calculator</a> breaks that figure down line by line.</td>
+        </tr>
+        <tr>
+          <th scope="row">Shoot day</th>
+          <td>12 hours. Overtime is 3,000 &#8376; per hour for every person on set.</td>
+        </tr>
+        <tr>
+          <th scope="row">Payment</th>
+          <td>70% after the contract is signed and no later than 5 working days before the shoot, 30% on delivery of the broadcast versions.</td>
+        </tr>
+        <tr>
+          <th scope="row">Rights</th>
+          <td>All rights, all media, one year, territory of Kazakhstan. A longer term, exclusivity or use outside Kazakhstan is quoted separately.</td>
+        </tr>
+        <tr>
+          <th scope="row">Locations</th>
+          <td>Steppe, desert, canyon, high mountains, salt flats and Soviet-modernist city architecture, including Charyn, Mangystau, Altyn-Emel and Kaindy. See <a href="./shooting-in-kazakhstan" style="border-bottom:1px dotted var(--ink-40)">shooting in Kazakhstan</a>.</td>
+        </tr>
+      </tbody>
+    </table>
   </section>
 
   <!-- ---- Claim ------------------------------------------------------------ -->
