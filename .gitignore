@@ -24,3 +24,9 @@ firmachi.kz-audit/
 
 # Competitor research (never deploy — publish = "." serves the repo root)
 competitor-profiles/
+
+# Разбор видимости в ИИ (never deploy — publish = "." serves the repo root).
+# Лежит в корне, рядом с боевыми страницами, и одним `git add -A` уехал бы
+# на firmachi.kz/GEO-ANALYSIS.md. Каталог firmachi.kz-audit/ закрыт выше,
+# а этот файл оставался открытым.
+GEO-ANALYSIS.md
